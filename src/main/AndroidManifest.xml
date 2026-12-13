@@ -120,7 +120,7 @@
 
     <provider
         android:name="android.support.v4.content.FileProvider"
-        android:authorities="org.billthefarmer.diary.fileprovider"
+        android:authorities="org.tietan.myary.fileprovider"
         android:exported="false"
         android:grantUriPermissions="true">
       <meta-data

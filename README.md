@@ -1,24 +1,34 @@
-# ![Diary](ic_launcher.png) Diary [![.github/workflows/main.yml](https://github.com/billthefarmer/diary/workflows/.github/workflows/build.yml/badge.svg)](https://github.com/billthefarmer/diary/actions) [![Release](https://img.shields.io/github/release/billthefarmer/diary.svg?logo=github)](https://github.com/billthefarmer/diary/releases)
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.svg" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/org.billthefarmer.diary)
+# ![Myary](ic_launcher.png) Myary
 
-## This app is no longer being maintained. Please feel free to fork or whatever.
+Myary is a fork of [Diary](https://github.com/billthefarmer/diary), originally
+created by Josep Portella Florit and maintained by Bill Farmer. This is an
+independent project and is not affiliated with the original Diary project.
 
-Diary is an innovative app where you could put your personal notes or
-personal journals every day. It's one of the best choices out there!
+Myary is a simple Android app for keeping personal notes and journal entries
+organized by date. Entries are stored as plain text files and can use Markdown
+formatting. Review past entries, see how your thoughts change over time, and
+document everyday life.
 
-If you have a habit of writing on your diary every day, a safe, simple
-and easy mobile diary app could be of great help. To date, the
-continued innovation in technology has paved the way to the
-development of paperless diary and notebooks.
+For downloads, see [Myary releases](https://github.com/7ie7an/myary/releases).
 
-It will help you keep it ordered by date like a traditional journal or
-personal diary.  You can make predictions about what will happen and
-see if they come true, and you can see how you changed over time, and
-read over memories, having a few laughs.  It's the funniest, quickest
-and easiest way to document your life through a series of notes.  The
-app is available on
-[F-Droid](https://f-droid.org/packages/org.billthefarmer.diary) and
-[here](https://github.com/billthefarmer/diary/releases).
+## Copyright and license
+
+Myary is derived from Diary. Copyright notices and attributions for the
+original authors and other contributors are retained in the source. This fork
+does not claim ownership of their work; copyright in new contributions remains
+with their respective authors. The project is licensed under the GNU General
+Public License, version 3 or (at your option) any later version (GPL-3.0-or-later).
+See [COPYING](COPYING) for the full license text. The license applies to this
+project as indicated by the source notices and does not replace the terms of
+third-party components, which retain their own licenses.
+
+## Maintenance and AI assistance
+
+I am not an experienced Android developer and use AI tools to help maintain
+Myary, including assistance with code changes and troubleshooting. AI-generated
+suggestions may be incomplete or incorrect, so changes are reviewed and tested
+as far as I am able. Please report problems through the repository's issue
+tracker.
 
 ![Diary](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/diary/Diary-phone.png) ![Calendar](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/diary/Calendar-phone.png)
 
@@ -251,7 +261,7 @@ You may put a link to the embedded [help
 file](file:///android_asset/help.md),
 `[Help](file:///android_asset/help.md)` in an entry. Selecting it will load
 a copy into the markdown view. Long touch on a word and choose
-**Select all** on the pop up menu. Select **Share**, and **Diary** in
+**Select all** on the pop up menu. Select **Share**, and **Myary** in
 the Share dialog. Choose a date in the date picker, and you will have
 a copy in the chosen entry.
 
@@ -273,7 +283,7 @@ current diary entry. Events will be added from the relevant calendar
 date.
 
 ## App widgets
-You may put Diary app widgets on the home screen. This will show
+You may put Myary app widgets on the home screen. This will show
 today's entry. The widget will be updated when today's entry is
 updated.
 

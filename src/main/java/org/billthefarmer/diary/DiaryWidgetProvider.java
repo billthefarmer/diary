@@ -57,7 +57,7 @@ public class DiaryWidgetProvider extends AppWidgetProvider
 {
     public final static String TAG = "DiaryWidgetProvider";
     public final static String WIDGET = "widget://";
-    public final static String ENTRY = "org.billthefarmer.diary.ENTRY";
+    public final static String ENTRY = "org.tietan.myary.ENTRY";
     public final static String PREF_WIDGET_ENTRY = "pref_widget_entry";
 
     public final static int PREV = 1;

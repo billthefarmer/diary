@@ -1,32 +1,32 @@
-**Diary - Frequently Asked Questions**
+**Myary - Frequently Asked Questions**
 
-**Diary - FAQ**
+**Myary - FAQ**
 
 This Frequently Asked Question will be continually updated to accommodate new information with respect to new updates and changes on the App and will be used inside the App to help users find answers to their questions.
 
 
-**What is Diary?**
+**What is Myary?**
 
 This application will help you keep it ordered by date like a traditional journal or personal diary.
  You can make predictions about what will happen and see if they come true, and you can see how you changed over time, and read over memories, having a few laughs. It's the funniest, quickest and easiest way to document your life through a series of notes.
 
 
-**Where can I download Diary?**
+**Where can I download Myary?**
 
-Diary can be downloaded from the F-Droid app store, It's simple and lightweight.
+Myary downloads are available from the [GitHub releases page](https://github.com/7ie7an/myary/releases).
 
 
-**Do I have to sign up or register before using Diary**
+**Do I have to sign up or register before using Myary?**
 
-Diary doesn't require any registration or sign up process before users can make use if it. Download and start the record of your daily activities.
+Myary doesn't require registration or sign-up. Install the app and start recording your daily activities.
 
 
 **How does privacy works?**
 
-Privacy with us is very simple. Nobody can read your notes, except yourself. All entries are private by default which means they are not visible or can not be read by the developer or anyone else. No information about you nor your device is been stored by Diary.
+Diary entries are stored locally in the folder you choose. Review the app's permissions and your device's backup settings to understand where your data may be accessible.
 
 
-**Are there other OS versions of Diary?**
+**Are there other OS versions of Myary?**
 
 For now, we only have an Android app available. We are currently working on making the Android experiences as solid as possible. Only then will we consider other platforms, but currently we have nothing to announce.
 

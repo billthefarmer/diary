@@ -21,7 +21,7 @@
 <resources
     xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation">
-  <string name="appName">Diary</string>
+  <string name="appName">Myary</string>
   <string name="today">Today</string>
   <string name="prevEntry">Previous</string>
   <string name="nextEntry">Next</string>
