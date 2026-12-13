@@ -204,7 +204,7 @@ public class Diary extends Activity
     public final static String TEXT_JAVASCRIPT = "text/javascript";
     public final static String APPLICATION_ZIP = "application/zip";
     public final static String FILE_PROVIDER =
-        "org.billthefarmer.diary.fileprovider";
+        "org.tietan.myary.fileprovider";
 
     public final static String MEDIA_TEMPLATE = "![%s](%s)";
     public final static String LINK_TEMPLATE = "[%s](%s)";

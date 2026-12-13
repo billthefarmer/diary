@@ -28,7 +28,7 @@ android {
     namespace = "org.billthefarmer.diary"
 
     defaultConfig {
-        applicationId "org.billthefarmer.diary"
+        applicationId "org.tietan.myary"
         minSdkVersion 21
         targetSdkVersion 28
         versionName "1.105"
