@@ -31,9 +31,11 @@
   <string name="findAll">Find all…</string>
   <string name="print">Print…</string>
   <string name="share">Share…</string>
+  <string name="addContent">Add content</string>
   <string name="addTime">Add time</string>
   <string name="addEvents">Add events</string>
   <string name="addMedia">Add media…</string>
+  <string name="addMap">Add map</string>
   <string name="editStyles">Edit styles…</string>
   <string name="editScript">Edit script…</string>
   <string name="backup">Backup…</string>

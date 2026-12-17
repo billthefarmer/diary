@@ -31,6 +31,10 @@ import android.content.res.Configuration;
 import android.graphics.Bitmap;
 import android.graphics.Canvas;
 import android.graphics.Color;
+import android.location.Criteria;
+import android.location.Location;
+import android.location.LocationListener;
+import android.location.LocationManager;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
@@ -124,6 +128,7 @@ public class Diary extends Activity
     public final static int REQUEST_WRITE = 2;
     public final static int REQUEST_TEMPLATE = 3;
     public final static int REQUEST_OPEN = 4;
+    public final static int REQUEST_LOCATION = 5;
 
     public final static int POSITION_DELAY = 128;
     public final static int VISIBLE_DELAY = 2048;
@@ -761,6 +766,9 @@ public class Diary extends Activity
         case R.id.addMedia:
             addMedia();
             break;
+        case R.id.addMap:
+            addMap();
+            break;
         case R.id.editStyles:
             editStyles();
             break;
@@ -867,8 +875,6 @@ public class Diary extends Activity
 
             uri = data.getData();
             doZip(uri);
-            // ZipTask zipTask = new ZipTask(this);
-            // zipTask.execute(uri);
             break;
         }
     }
@@ -1730,6 +1736,59 @@ public class Diary extends Activity
         haveMedia = false;
     }
 
+    // addMap
+    private void addMap()
+    {
+        if ((Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) &&
+             checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION)
+            != PackageManager.PERMISSION_GRANTED)
+        {
+            requestPermissions(new String[]
+            {Manifest.permission.ACCESS_FINE_LOCATION,
+             Manifest.permission.ACCESS_COARSE_LOCATION},
+                               REQUEST_LOCATION);
+            return;
+        }
+
+        LocationManager locationManager = (LocationManager)
+            getSystemService(LOCATION_SERVICE);
+        String provider = locationManager.getBestProvider(new Criteria(), true);
+        Location location = locationManager.getLastKnownLocation(provider);
+        if (location == null)
+            locationManager.requestSingleUpdate(provider, new LocationListener()
+            {
+                @Override
+                public void onLocationChanged(Location location)
+                {
+                    located(location);
+                }
+
+                @Override
+                public void onStatusChanged(String provider, int status,
+                                            Bundle extras) {}
+                @Override
+                public void onProviderEnabled(String provider) {}
+
+                @Override
+                public void onProviderDisabled(String provider) {}
+            }, null);
+
+        else
+            located(location);
+    }
+
+    // located
+    private void located(Location location)
+    {
+        double lat = location.getLatitude();
+	double lng = location.getLongitude();
+
+        String mapText = String.format(Locale.ENGLISH, GEO_TEMPLATE, lat, lng);
+        Editable editable = textView.getEditableText();
+        int position = textView.getSelectionStart();
+        editable.insert(position, mapText);
+    }
+
     // getBaseUrl
     private String getBaseUrl()
     {
@@ -1834,9 +1893,6 @@ public class Diary extends Activity
         // Get search string
         String search = searchView.getQuery().toString();
         doFind(search);
-        // Execute find task
-        // FindTask findTask = new FindTask(this);
-        // findTask.execute(search);
     }
 
     // print
@@ -1995,8 +2051,6 @@ public class Diary extends Activity
                 // Start zip task
                 Uri uri = Uri.fromFile(file);
                 doZip(uri);
-                // ZipTask zipTask = new ZipTask(this);
-                // zipTask.execute(uri);
                 break;
 
             case DialogInterface.BUTTON_NEUTRAL:
@@ -2312,6 +2366,15 @@ public class Diary extends Activity
                     grantResults[i] == PackageManager.PERMISSION_GRANTED)
                     // Granted, template
                     template();
+            break;
+
+        case REQUEST_LOCATION:
+            for (int i = 0; i < grantResults.length; i++)
+                if (permissions[i].equals(Manifest.permission
+                                          .ACCESS_COARSE_LOCATION) &&
+                    grantResults[i] == PackageManager.PERMISSION_GRANTED)
+                    // Granted, map
+                    addMap();
             break;
         }
     }

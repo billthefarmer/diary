@@ -78,17 +78,28 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
       android:showAsAction="never"
       android:title="@string/share" />
   <item
-      android:id="@+id/addTime"
+      android:id="@+id/addContent"
       android:showAsAction="never"
-      android:title="@string/addTime" />
-  <item
-      android:id="@+id/addEvents"
-      android:showAsAction="never"
-      android:title="@string/addEvents" />
-  <item
-      android:id="@+id/addMedia"
-      android:showAsAction="never"
-      android:title="@string/addMedia" />
+      android:title="@string/addContent">
+    <menu>
+      <item
+          android:id="@+id/addTime"
+          android:showAsAction="never"
+          android:title="@string/addTime" />
+      <item
+          android:id="@+id/addEvents"
+          android:showAsAction="never"
+          android:title="@string/addEvents" />
+      <item
+          android:id="@+id/addMedia"
+          android:showAsAction="never"
+          android:title="@string/addMedia" />
+      <item
+          android:id="@+id/addMap"
+          android:showAsAction="never"
+          android:title="@string/addMap" />
+    </menu>
+  </item>
   <item
       android:id="@+id/editStyles"
       android:showAsAction="never"
