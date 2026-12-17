@@ -1787,6 +1787,8 @@ public class Diary extends Activity
         Editable editable = textView.getEditableText();
         int position = textView.getSelectionStart();
         editable.insert(position, mapText);
+
+        loadMarkdown();
     }
 
     // getBaseUrl
