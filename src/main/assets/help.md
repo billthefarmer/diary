@@ -21,6 +21,8 @@
 * Incremental search of diary entries
 * Add events to calendar
 * Add events from calendar
+* Add map of current location
+* Add weather at current location
 * Show today's entry in app widget
 * Dark or light theme for editing
 * Back up entries to a zip file
@@ -41,9 +43,12 @@ The toolbar buttons are, from left to right:
 * **Print** &ndash; print current diary entry
 * **Share** &ndash; share current diary entry
 * **Use template** &ndash; use template for current entry if empty
-* **Add time** &ndash; Add the current time to diary entry
-* **Add events** &ndash; Add calendar events to diary entry
-* **Add media** &ndash; show a media picker to select media
+* **Add content**
+  * **Add time** &ndash; Add the current time to diary entry
+  * **Add events** &ndash; Add calendar events to diary entry
+  * **Add media** &ndash; show a media picker to select media
+  * **Add map** &ndash; Add an OpenStreetMap map to diary entry
+  * **Add weather** &ndash; Add current weather to diary entry
 * **Edit styles** &ndash; show an editor to edit the custom styles
 * **Edit script** &ndash; show an editor to edit custom javascript
 * **Backup** &ndash; backup entries to a zip file
@@ -212,7 +217,19 @@ a copy in the chosen entry.
 You may put [OpenStreetMap](https://www.openstreetmap.org) maps in
 diary pages with a geo URI `![osm](geo:<lat>,<lng>)`. Geo uris
 received from other apps will be converted to
-`![osm](geo:<lat>,<lng>)` syntax in the diary entry.
+`![osm](geo:<lat>,<lng>)` syntax in the diary entry. The **Add map**
+menu entry will ask for the location permission and add a map of the
+current location. The permission may be refused in which case it just
+won't work.
+
+## Weather
+The **Add weather** menu entry will ask for the location permission
+and add the current weather at the current location. The permission
+may be refused in which case it just won't work.
+
+| Weather | Temperature | Humidity | Precipitation | Wind |
+| :-: | :-: | :-: | :-: | :-: |
+| ☀️ | 10.5°C  7.4°C | 79% | 0.00mm | 16.2km/h WSW |
 
 ## Events
 You may add an event to the calendar by adding a line to a diary entry

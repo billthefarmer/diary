@@ -73,8 +73,8 @@ in this app. This doesn't appear to work on older phones. Using the
 * Incremental search of diary entries
 * Add events to calendar
 * Add events from calendar
-* Add map
-* Add weather
+* Add map of current location
+* Add weather at current location
 * Show today's entry in app widget
 * Dark or light theme for editing
 * Back up entries to a zip file
