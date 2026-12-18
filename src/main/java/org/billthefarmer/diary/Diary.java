@@ -48,6 +48,7 @@ import android.text.Html;
 import android.text.Spanned;
 import android.text.TextWatcher;
 import android.text.style.BackgroundColorSpan;
+import android.util.JsonReader;
 import android.util.Log;
 import android.view.ActionMode;
 import android.view.GestureDetector;
@@ -86,6 +87,7 @@ import java.io.FileReader;
 import java.io.FileWriter;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.net.URL;
 import java.text.DateFormat;
 import java.text.NumberFormat;
 import java.text.SimpleDateFormat;
@@ -129,6 +131,7 @@ public class Diary extends Activity
     public final static int REQUEST_TEMPLATE = 3;
     public final static int REQUEST_OPEN = 4;
     public final static int REQUEST_LOCATION = 5;
+    public final static int REQUEST_WEATHER = 6;
 
     public final static int POSITION_DELAY = 128;
     public final static int VISIBLE_DELAY = 2048;
@@ -220,15 +223,29 @@ public class Diary extends Activity
         "<video controls src=\"%s\"></video>";
     public final static String EVENT_TEMPLATE = "@:$1 $2";
     public final static String MAP_TEMPLATE =
-        "<iframe width=\"560\" height=\"420\" " +
-        "src=\"https://www.openstreetmap.org/export/embed.html?" +
-        "bbox=%f,%f,%f,%f&amp;layer=mapnik\">" +
-        "</iframe><br/><small>" +
-        "<a href=\"https://www.openstreetmap.org/#map=16/%f/%f\">" +
-        "View Larger Map</a></small>";
+        "<iframe width=\"560\" height=\"420\" "
+        + "src=\"https://www.openstreetmap.org/export/embed.html?"
+        + "bbox=%f,%f,%f,%f&amp;layer=mapnik\">"
+        + "</iframe><br/><small>"
+        + "<a href=\"https://www.openstreetmap.org/#map=16/%f/%f\">"
+        + "View Larger Map</a></small>";
     public final static String GEO_TEMPLATE = "![osm](geo:%f,%f)";
     public final static String POSN_TEMPLATE = "[#]: # (%d)";
     public final static String EVENTS_TEMPLATE = "@:%s %s\n";
+    public static final String WEATHER_URL =
+        "https://api.open-meteo.com/v1/forecast"
+        + "?latitude=%.6f&longitude=%.6f"
+        + "&current=temperature_2m,relative_humidity_2m,"
+        + "apparent_temperature,precipitation,"
+        + "weather_code,wind_speed_10m,wind_direction_10m"
+        + "&timezone=auto";
+    public static final String WEATHER_TEMPLATE =
+        "\n\n| %s | %s | %s | %s | %s |\n"
+        + "| :-: | :-: | :-: | :-: | :-: |\n"
+        + "| %s | %s°C  %s°C | %s%% | %smm | %skm/h %s |\n";
+    public final static String directions[] =
+    {"N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE",
+     "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"};
 
     public final static String BRACKET_CHARS = "([{<";
     public final static String DOT_PNG = ".png";
@@ -249,6 +266,15 @@ public class Diary extends Activity
     public final static String VIDEO = "video";
     public final static String ELLIPSIS = "…";
     public final static String PACKAGE = "package:";
+
+    public final static String CURRENT = "current";
+    public final static String TEMPERATURE_2M = "temperature_2m";
+    public final static String RELATIVE_HUMIDITY_2M = "relative_humidity_2m";
+    public final static String APPARENT_TEMPERATURE = "apparent_temperature";
+    public final static String PRECIPITATION = "precipitation";
+    public final static String WEATHER_CODE = "weather_code";
+    public final static String WIND_SPEED_10M = "wind_speed_10m";
+    public final static String WIND_DIRECTION_10M = "wind_direction_10m";
 
     private boolean custom = true;
     private boolean markdown = true;
@@ -768,6 +794,9 @@ public class Diary extends Activity
             break;
         case R.id.addMap:
             addMap();
+            break;
+        case R.id.addWeather:
+            addWeather();
             break;
         case R.id.editStyles:
             editStyles();
@@ -1760,7 +1789,7 @@ public class Diary extends Activity
                 @Override
                 public void onLocationChanged(Location location)
                 {
-                    located(location);
+                    addMap(location);
                 }
 
                 @Override
@@ -1774,11 +1803,11 @@ public class Diary extends Activity
             }, null);
 
         else
-            located(location);
+            addMap(location);
     }
 
-    // located
-    private void located(Location location)
+    // addMap
+    private void addMap(Location location)
     {
         double lat = location.getLatitude();
 	double lng = location.getLongitude();
@@ -1789,6 +1818,209 @@ public class Diary extends Activity
         editable.insert(position, mapText);
 
         loadMarkdown();
+    }
+
+    // addWeather
+    private void addWeather()
+    {
+        if ((Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) &&
+             checkSelfPermission(Manifest.permission.ACCESS_COARSE_LOCATION)
+            != PackageManager.PERMISSION_GRANTED)
+        {
+            requestPermissions(new String[]
+            {Manifest.permission.ACCESS_FINE_LOCATION,
+             Manifest.permission.ACCESS_COARSE_LOCATION},
+                               REQUEST_WEATHER);
+            return;
+        }
+
+        LocationManager locationManager = (LocationManager)
+            getSystemService(LOCATION_SERVICE);
+        String provider = locationManager.getBestProvider(new Criteria(), true);
+        Location location = locationManager.getLastKnownLocation(provider);
+        if (location == null)
+            locationManager.requestSingleUpdate(provider, new LocationListener()
+            {
+                @Override
+                public void onLocationChanged(Location location)
+                {
+                    addWeather(location);
+                }
+
+                @Override
+                public void onStatusChanged(String provider, int status,
+                                            Bundle extras) {}
+                @Override
+                public void onProviderEnabled(String provider) {}
+
+                @Override
+                public void onProviderDisabled(String provider) {}
+            }, null);
+
+        else
+            addWeather(location);
+    }
+
+    private void addWeather(Location location)
+    {
+        double lat = location.getLatitude();
+	double lng = location.getLongitude();
+
+        String url = String.format(Locale.ENGLISH, WEATHER_URL, lat, lng);
+
+        executor.execute(() ->
+        {
+            // Read the json from the url
+            try (JsonReader reader = new JsonReader
+                 (new InputStreamReader
+                  (new URL(url).openStream())))
+            {
+                int code = 0;
+                int dir = 0;
+                String temp = "-";
+                String humid = "-";
+                String appTemp = "-";
+                String precip = "-";
+                String wind = "-";
+
+                reader.beginObject();
+                while (reader.hasNext())
+                {
+                    if (CURRENT.equals(reader.nextName()))
+                    {
+                        reader.beginObject();
+                        while (reader.hasNext())
+                        {
+                            switch (reader.nextName())
+                            {
+                            case TEMPERATURE_2M:
+                                temp = reader.nextString();
+                                break;
+
+                            case RELATIVE_HUMIDITY_2M:
+                                humid = reader.nextString();
+                                break;
+
+                            case APPARENT_TEMPERATURE:
+                                appTemp = reader.nextString();
+                                break;
+
+                            case PRECIPITATION:
+                                precip = reader.nextString();
+                                break;
+
+                            case WEATHER_CODE:
+                                code = reader.nextInt();
+                                break;
+
+                            case WIND_SPEED_10M:
+                                wind = reader.nextString();
+                                break;
+
+                            case WIND_DIRECTION_10M:
+                                dir = reader.nextInt();
+                                break;
+
+                            default:
+                                reader.skipValue();
+                                break;
+                            }
+                        }
+                        reader.endObject();
+                    }
+
+                    else
+                        reader.skipValue();
+                }
+                reader.endObject();
+                reader.close();
+
+                String emoji = getWeatherEmoji(code);
+                String direction = getWindDirection(dir);
+                String weatherText =
+                    String.format(Locale.ENGLISH, WEATHER_TEMPLATE,
+                                  getString(R.string.weather),
+                                  getString(R.string.temp),
+                                  getString(R.string.humid),
+                                  getString(R.string.precip),
+                                  getString(R.string.wind),
+                                  emoji, temp, appTemp, humid,
+                                  precip, wind, direction);
+                textView.post(() ->
+                {
+                    Editable editable = textView.getEditableText();
+                    int position = textView.getSelectionStart();
+                    editable.insert(position, weatherText);
+
+                    loadMarkdown();
+                });
+            }
+
+            catch (Exception e)
+            {
+                textView.post(() -> alertDialog(R.string.appName,
+                                                e.getMessage(),
+                                                android.R.string.ok));
+                e.printStackTrace();
+            }
+        });
+    }
+
+    // getWeatherEmoji
+    private String getWeatherEmoji(int code)
+    {
+        switch (code)
+        {
+            case 0:
+                return "☀️";
+            case 1:
+                return "🌤️";
+            case 2:
+                return "⛅";
+            case 3:
+                return "☁️";
+            case 45:
+            case 48:
+                return "🌫️";
+            case 51:
+            case 53:
+            case 55:
+                return "🌦️";
+            case 56:
+            case 57:
+            case 61:
+            case 63:
+            case 65:
+            case 66:
+            case 67:
+            case 80:
+            case 81:
+            case 82:
+                return "🌧️";
+            case 71:
+            case 73:
+            case 75:
+            case 77:
+            case 85:
+            case 86:
+                return "🌨️";
+            case 95:
+            case 96:
+            case 99:
+                return "⛈️";
+            default:
+                return "🌡️";
+        }
+    }
+
+    // getWeatherDirection
+    private String getWindDirection(int dir)
+    {
+        if (dir < 0 || dir > 359)
+            return "-";
+
+        int index = (int) Math.round((dir + 11.25) / 22.5);
+        return directions[index];
     }
 
     // getBaseUrl
@@ -2377,6 +2609,15 @@ public class Diary extends Activity
                     grantResults[i] == PackageManager.PERMISSION_GRANTED)
                     // Granted, map
                     addMap();
+            break;
+
+        case REQUEST_WEATHER:
+            for (int i = 0; i < grantResults.length; i++)
+                if (permissions[i].equals(Manifest.permission
+                                          .ACCESS_COARSE_LOCATION) &&
+                    grantResults[i] == PackageManager.PERMISSION_GRANTED)
+                    // Granted, weather
+                    addWeather();
             break;
         }
     }

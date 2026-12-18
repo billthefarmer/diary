@@ -98,6 +98,10 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
           android:id="@+id/addMap"
           android:showAsAction="never"
           android:title="@string/addMap" />
+      <item
+          android:id="@+id/addWeather"
+          android:showAsAction="never"
+          android:title="@string/addWeather" />
     </menu>
   </item>
   <item

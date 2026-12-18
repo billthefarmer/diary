@@ -36,6 +36,7 @@
   <string name="addEvents">Add events</string>
   <string name="addMedia">Add media…</string>
   <string name="addMap">Add map</string>
+  <string name="addWeather">Add weather</string>
   <string name="editStyles">Edit styles…</string>
   <string name="editScript">Edit script…</string>
   <string name="backup">Backup…</string>
@@ -47,6 +48,11 @@
   <string name="save">Save</string>
   <string name="discard">Discard</string>
   <string name="manageFiles"><p>In order to have access to the diary entries <b>Diary</b> must use the <b>Files</b> or <b>All files access</b> permission depending upon the version of Android. If this is not allowed the app may still be able to access files using the <b>Storage</b> button in the file chooser.</p></string>
+  <string name="temp">Temperature</string>
+  <string name="humid">Humidity</string>
+  <string name="precip">Precipitation</string>
+  <string name="weather">Weather</string>
+  <string name="wind">Wind</string>
   <string name="files">Files</string>
   <string name="access">Access all files</string>
   <string name="settings">Settings</string>
