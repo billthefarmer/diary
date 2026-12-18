@@ -1,90 +1,96 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Using on Diary</title>
-    <link>https://billthefarmer.github.io/diary/using/</link>
-    <description>Recent content in Using on Diary</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
-    <lastBuildDate>Sun, 27 Feb 2022 19:09:07 +0000</lastBuildDate>
-    <atom:link href="https://billthefarmer.github.io/diary/using/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Toolbar</title>
-      <link>https://billthefarmer.github.io/diary/using/toolbar/</link>
-      <pubDate>Sun, 16 Feb 2020 19:16:22 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/toolbar/</guid>
-      <description>The toolbar items:&#xA;Cancel – cancel edits of current entry Previous – show the previous entry or today Next – show the next entry or today if next Today – show today&amp;rsquo;s entry And on the menu:&#xA;Go to date – show a date picker calendar to select a new date Index – go to index page if set Search – incremental search of diary entry Find all – find all diary entries containing search text Print – print current diary entry Share – share current diary entry Use template – use template for current entry if empty Add time – add the current time to diary entry Add events – add calendar events to diary entry Add media – show a media picker to select media Edit styles – show an editor to edit the custom styles Edit script – show an editor to edit custom javascript Backup – backup entries to a zip file Settings – show the settings </description>
-    </item>
-    <item>
-      <title>Swipe</title>
-      <link>https://billthefarmer.github.io/diary/using/swipe/</link>
-      <pubDate>Sun, 16 Feb 2020 19:28:32 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/swipe/</guid>
-      <description>Left and right Swipe left and right in the diary page will show the next or previous day, or in the custom calendar will show the next or previous month.&#xA;Up and down Swipe up and down with two fingers in the diary page will show the previous or next month, or in the custom calendar will show the previous or next year.</description>
-    </item>
-    <item>
-      <title>Double Tap</title>
-      <link>https://billthefarmer.github.io/diary/using/double-tap/</link>
-      <pubDate>Sun, 16 Feb 2020 19:15:28 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/double-tap/</guid>
-      <description>In the formatted view a double tap on the screen will switch to the edit view in approximately the same position in the markdown text. The accuracy is dependent on the text formatting and media in the entry.</description>
-    </item>
-    <item>
-      <title>Editing</title>
-      <link>https://billthefarmer.github.io/diary/using/editing/</link>
-      <pubDate>Sun, 16 Feb 2020 19:15:38 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/editing/</guid>
-      <description>In markdown mode the Edit button floating above the page allows editing entries. The Accept button restores the formatted view. A long touch on the button hides it until the device is rotated or a long touch on the page.&#xA;See Markdown for markdown syntax.</description>
-    </item>
-    <item>
-      <title>Scrolling</title>
-      <link>https://billthefarmer.github.io/diary/using/scrolling/</link>
-      <pubDate>Sun, 16 Feb 2020 19:16:01 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/scrolling/</guid>
-      <description>Scrolling the page up will temporarily hide the floating button. Scrolling down restores it.</description>
-    </item>
-    <item>
-      <title>Search</title>
-      <link>https://billthefarmer.github.io/diary/using/search/</link>
-      <pubDate>Sun, 16 Feb 2020 19:16:11 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/search/</guid>
-      <description>You may search diary entries, the search will update as text is entered into the search field. Use the search widget or keyboard action button to find the next match. To find and edit text, search in the markdown view, and then double tap where you want to edit. This will switch to the edit view at about the right place.</description>
-    </item>
-    <item>
-      <title>Find All</title>
-      <link>https://billthefarmer.github.io/diary/using/find-all/</link>
-      <pubDate>Sun, 16 Feb 2020 19:48:32 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/find-all/</guid>
-      <description>You may find all diary entries that contain the current search text. This menu item will only appear while the search widget is active. A dialog will pop up with a list of matching entries. Touch an entry to open that entry. You may repeat this or refine the search text to find the desired entry.</description>
-    </item>
-    <item>
-      <title>Index Page</title>
-      <link>https://billthefarmer.github.io/diary/using/index-page/</link>
-      <pubDate>Sun, 16 Feb 2020 19:51:58 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/index-page/</guid>
-      <description>You may use an index page. If an index page is set the app will start on that page unless receiving media from another app.See Links for the syntax for links to other diary entries and external sites.</description>
-    </item>
-    <item>
-      <title>Template</title>
-      <link>https://billthefarmer.github.io/diary/using/template/</link>
-      <pubDate>Sun, 27 Feb 2022 19:08:55 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/template/</guid>
-      <description>You may use an entry template. If a template is set it will be copied to today&amp;rsquo;s entry if it is empty.</description>
-    </item>
-    <item>
-      <title>Widget</title>
-      <link>https://billthefarmer.github.io/diary/using/widget/</link>
-      <pubDate>Sun, 27 Feb 2022 19:09:07 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/widget/</guid>
-      <description>The widget will show as much of the entry as will fit in the size chosen. Images, maps, and other media will not display because of android widget limitations. Bullet points do not work very well, but can be constructed using HTML entities so they appear the same in the widget:&#xA;&amp;amp;nbsp; &amp;amp;bullet;&amp;amp;nbsp; Test item&amp;lt;br&amp;gt; • Test item</description>
-    </item>
-    <item>
-      <title>Help</title>
-      <link>https://billthefarmer.github.io/diary/using/help/</link>
-      <pubDate>Sun, 16 Feb 2020 19:15:48 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/using/help/</guid>
-      <description>There is a help, a test, an example styles file and an example script file, which may be copied in to an entry for reference if required.&#xA;You may put a link to the embedded help file, [Help](file:///android_asset/help.md) in an entry. Selecting it will load a copy into the markdown view. Long touch on a word and choose Select all on the pop up menu. Select Share, and Diary in the Share dialog.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Using on Diary</title>
+		<link>https://billthefarmer.github.io/diary/using/</link>
+		<description>Recent content in Using on Diary</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+			<copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
+		
+		
+			<lastBuildDate>Sun, 27 Feb 2022 19:09:07 +0000</lastBuildDate>
+		
+			<atom:link href="https://billthefarmer.github.io/diary/using/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Toolbar</title>
+				<link>https://billthefarmer.github.io/diary/using/toolbar/</link>
+				<pubDate>Sun, 16 Feb 2020 19:16:22 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/toolbar/</guid>
+				<description>&lt;p&gt;The toolbar items:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Cancel&lt;/strong&gt; – cancel edits of current entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Previous&lt;/strong&gt; – show the previous entry or today&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Next&lt;/strong&gt; – show the next entry or today if next&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Today&lt;/strong&gt; – show today&amp;rsquo;s entry&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;And on the menu:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Go to date&lt;/strong&gt; – show a date picker calendar to select a new date&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Index&lt;/strong&gt; – go to index page if set&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Search&lt;/strong&gt; – incremental search of diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Find all&lt;/strong&gt; – find all diary entries containing search text&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Print&lt;/strong&gt; – print current diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Share&lt;/strong&gt; – share current diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Use template&lt;/strong&gt; – use template for current entry if empty&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add content&lt;/strong&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add time&lt;/strong&gt; – add the current time to diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add events&lt;/strong&gt; – add calendar events to diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add media&lt;/strong&gt; – show a media picker to select media&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add map&lt;/strong&gt; – Add an OpenStreetMap map to diary entry&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Add weather&lt;/strong&gt; – Add current weather to diary entry&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Edit styles&lt;/strong&gt; – show an editor to edit the custom styles&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Edit script&lt;/strong&gt; – show an editor to edit custom javascript&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Backup&lt;/strong&gt; – backup entries to a zip file&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Settings&lt;/strong&gt; – show the settings&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Swipe</title>
+				<link>https://billthefarmer.github.io/diary/using/swipe/</link>
+				<pubDate>Sun, 16 Feb 2020 19:28:32 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/swipe/</guid>
+				<description>&lt;h4 id=&#34;left-and-right&#34;&gt;Left and right&lt;/h4&gt;&#xA;&lt;p&gt;Swipe left and right in the diary page will show the next or previous&#xA;day, or in the custom calendar will show the next or previous month.&lt;/p&gt;&#xA;&lt;h4 id=&#34;up-and-down&#34;&gt;Up and down&lt;/h4&gt;&#xA;&lt;p&gt;Swipe up and down with two fingers in the diary page will show the&#xA;previous or next month, or in the custom calendar will show the&#xA;previous or next year.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Double Tap</title>
+				<link>https://billthefarmer.github.io/diary/using/double-tap/</link>
+				<pubDate>Sun, 16 Feb 2020 19:15:28 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/double-tap/</guid>
+				<description>&lt;p&gt;In the formatted view a double tap on the screen will switch to the&#xA;edit view in approximately the same position in the markdown text. The&#xA;accuracy is dependent on the text formatting and media in the entry.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Editing</title>
+				<link>https://billthefarmer.github.io/diary/using/editing/</link>
+				<pubDate>Sun, 16 Feb 2020 19:15:38 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/editing/</guid>
+				<description>&lt;p&gt;In markdown mode the &lt;strong&gt;Edit&lt;/strong&gt; button floating above the page allows&#xA;editing entries. The &lt;strong&gt;Accept&lt;/strong&gt; button restores the formatted view. A&#xA;long touch on the button hides it until the device is rotated or a&#xA;long touch on the page.&lt;/p&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://daringfireball.net/projects/markdown&#34;&gt;Markdown&lt;/a&gt; for&#xA;markdown syntax.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Scrolling</title>
+				<link>https://billthefarmer.github.io/diary/using/scrolling/</link>
+				<pubDate>Sun, 16 Feb 2020 19:16:01 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/scrolling/</guid>
+				<description>&lt;p&gt;Scrolling the page up will temporarily hide the floating&#xA;button. Scrolling down restores it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Search</title>
+				<link>https://billthefarmer.github.io/diary/using/search/</link>
+				<pubDate>Sun, 16 Feb 2020 19:16:11 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/search/</guid>
+				<description>&lt;p&gt;You may search diary entries, the search will update as text is&#xA;entered into the search field. Use the search widget or keyboard&#xA;action button to find the next match. To find and edit text, search in&#xA;the markdown view, and then double tap where you want to edit. This&#xA;will switch to the edit view at about the right place.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Find All</title>
+				<link>https://billthefarmer.github.io/diary/using/find-all/</link>
+				<pubDate>Sun, 16 Feb 2020 19:48:32 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/find-all/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;images/Find-phone.png&#34; alt=&#34;Find all&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;You may find all diary entries that contain the current search&#xA;text. This menu item will only appear while the search widget is&#xA;active. A dialog will pop up with a list of matching entries. Touch an&#xA;entry to open that entry. You may repeat this or refine the search&#xA;text to find the desired entry.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Index Page</title>
+				<link>https://billthefarmer.github.io/diary/using/index-page/</link>
+				<pubDate>Sun, 16 Feb 2020 19:51:58 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/index-page/</guid>
+				<description>&lt;p&gt;You may use an index page. If an index page is set the app will start&#xA;on that page unless receiving media from another app.See &lt;a href=&#34;https://billthefarmer.github.io/diary/using/index-page/#links&#34;&gt;Links&lt;/a&gt;&#xA;for the syntax for links to other diary entries and external sites.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Template</title>
+				<link>https://billthefarmer.github.io/diary/using/template/</link>
+				<pubDate>Sun, 27 Feb 2022 19:08:55 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/template/</guid>
+				<description>&lt;p&gt;You may use an entry template. If a template is set it will be copied&#xA;to today&amp;rsquo;s entry if it is empty.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Widget</title>
+				<link>https://billthefarmer.github.io/diary/using/widget/</link>
+				<pubDate>Sun, 27 Feb 2022 19:09:07 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/widget/</guid>
+				<description>&lt;p&gt;The widget will show as much of the entry as will fit in the size&#xA;chosen. Images, maps, and other media will not display because of&#xA;android widget limitations. Bullet points do not work very well, but&#xA;can be constructed using HTML entities so they appear the same in the&#xA;widget:&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;&amp;amp;nbsp; &amp;amp;bullet;&amp;amp;nbsp; Test item&amp;lt;br&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;  •  Test item&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Help</title>
+				<link>https://billthefarmer.github.io/diary/using/help/</link>
+				<pubDate>Sun, 16 Feb 2020 19:15:48 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/using/help/</guid>
+				<description>&lt;p&gt;There is a &lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/help.md&#34;&gt;help&lt;/a&gt;, a &lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/test.md&#34;&gt;test&lt;/a&gt;, an example &lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/styles.md&#34;&gt;styles&lt;/a&gt; file and an&#xA;example &lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/script.md&#34;&gt;script&lt;/a&gt; file, which may be copied in to an entry for&#xA;reference if required.&lt;/p&gt;&#xA;&lt;p&gt;You may put a link to the embedded &lt;a href=&#34;#ZgotmplZ&#34;&gt;help&#xA;file&lt;/a&gt;,&#xA;&lt;code&gt;[Help](file:///android_asset/help.md)&lt;/code&gt; in an entry. Selecting it will&#xA;load a copy into the markdown view. Long touch on a word and choose&#xA;&lt;strong&gt;Select all&lt;/strong&gt; on the pop up menu. Select &lt;strong&gt;Share&lt;/strong&gt;, and &lt;strong&gt;Diary&lt;/strong&gt; in&#xA;the Share dialog. Choose a date in the date picker, and you will have&#xA;a copy in the chosen entry.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

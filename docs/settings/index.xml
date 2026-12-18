@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Settings on Diary</title>
-    <link>https://billthefarmer.github.io/diary/settings/</link>
-    <description>Recent content in Settings on Diary</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
-    <lastBuildDate>Sun, 16 Feb 2020 19:14:54 +0000</lastBuildDate>
-    <atom:link href="https://billthefarmer.github.io/diary/settings/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Settings</title>
-      <link>https://billthefarmer.github.io/diary/settings/settings/</link>
-      <pubDate>Sun, 16 Feb 2020 19:14:54 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/settings/settings/</guid>
-      <description>Use custom calendar – Use custom calendar that shows diary entries rather than date picker calendar Use markdown – Use markdown formatting for diary entries Folder – Change diary entry storage folder. Caution – diary entries and styles will not be moved Index – Set an index page. Use the date picker to choose a date. Template – Set a template page. Use the date picker to choose a date.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Settings on Diary</title>
+		<link>https://billthefarmer.github.io/diary/settings/</link>
+		<description>Recent content in Settings on Diary</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+			<copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
+		
+		
+			<lastBuildDate>Sun, 16 Feb 2020 19:14:54 +0000</lastBuildDate>
+		
+			<atom:link href="https://billthefarmer.github.io/diary/settings/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Settings</title>
+				<link>https://billthefarmer.github.io/diary/settings/settings/</link>
+				<pubDate>Sun, 16 Feb 2020 19:14:54 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/settings/settings/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Use custom calendar&lt;/strong&gt; – Use custom calendar that shows diary&#xA;entries rather than date picker calendar&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Use markdown&lt;/strong&gt; – Use markdown formatting for diary entries&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Folder&lt;/strong&gt; – Change diary entry storage folder. Caution –&#xA;diary entries and styles will not be moved&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Index&lt;/strong&gt; – Set an index page. Use the date picker to choose a date.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Template&lt;/strong&gt; – Set a template page. Use the date picker to&#xA;choose a date.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Browser&lt;/strong&gt; – Use browser for external links&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Copy images&lt;/strong&gt; – Copy images to current folder&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Theme&lt;/strong&gt; – Choose theme for editing&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;About&lt;/strong&gt; – Show app version, licence and credits&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

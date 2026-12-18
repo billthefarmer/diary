@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Introduction on Diary</title>
-    <link>https://billthefarmer.github.io/diary/introduction/</link>
-    <description>Recent content in Introduction on Diary</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
-    <lastBuildDate>Sun, 16 Feb 2020 19:09:23 +0000</lastBuildDate>
-    <atom:link href="https://billthefarmer.github.io/diary/introduction/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Features</title>
-      <link>https://billthefarmer.github.io/diary/introduction/features/</link>
-      <pubDate>Sun, 16 Feb 2020 19:09:23 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/introduction/features/</guid>
-      <description> Entries saved in plain text files Browse entries English, Catalan, Spanish, Italian, Japanese, German, French, Polish, Brazilian Portuguese, Dutch and simplified Chinese Choice of date picker calendars Diary entries may use markdown formatting Optional index page Optional entry template Display media stored in diary folders Display OpenStreetMap maps Print diary entries Share diary entries Add media from media providers Receive media from other apps Receive geo uris from other apps Incremental search of diary entries Add events to calendar Add events from calendar Show today&amp;rsquo;s entry in app widget Dark or light theme for editing Back up entries to a zip file Optional edit cursor position control </description>
-    </item>
-  </channel>
+	<channel>
+		<title>Introduction on Diary</title>
+		<link>https://billthefarmer.github.io/diary/introduction/</link>
+		<description>Recent content in Introduction on Diary</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+			<copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
+		
+		
+			<lastBuildDate>Sun, 16 Feb 2020 19:09:23 +0000</lastBuildDate>
+		
+			<atom:link href="https://billthefarmer.github.io/diary/introduction/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Features</title>
+				<link>https://billthefarmer.github.io/diary/introduction/features/</link>
+				<pubDate>Sun, 16 Feb 2020 19:09:23 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/introduction/features/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;Entries saved in plain text files&lt;/li&gt;&#xA;&lt;li&gt;Browse entries&lt;/li&gt;&#xA;&lt;li&gt;English, Catalan, Spanish, Italian, Japanese, German, French,&#xA;Polish, Brazilian Portuguese, Dutch and simplified Chinese&lt;/li&gt;&#xA;&lt;li&gt;Choice of date picker calendars&lt;/li&gt;&#xA;&lt;li&gt;Diary entries may use markdown formatting&lt;/li&gt;&#xA;&lt;li&gt;Optional index page&lt;/li&gt;&#xA;&lt;li&gt;Optional entry template&lt;/li&gt;&#xA;&lt;li&gt;Display media stored in diary folders&lt;/li&gt;&#xA;&lt;li&gt;Display &lt;a href=&#34;https://www.openstreetmap.org&#34;&gt;OpenStreetMap&lt;/a&gt; maps&lt;/li&gt;&#xA;&lt;li&gt;Print diary entries&lt;/li&gt;&#xA;&lt;li&gt;Share diary entries&lt;/li&gt;&#xA;&lt;li&gt;Add media from media providers&lt;/li&gt;&#xA;&lt;li&gt;Receive media from other apps&lt;/li&gt;&#xA;&lt;li&gt;Receive geo uris from other apps&lt;/li&gt;&#xA;&lt;li&gt;Incremental search of diary entries&lt;/li&gt;&#xA;&lt;li&gt;Add events to calendar&lt;/li&gt;&#xA;&lt;li&gt;Add events from calendar&lt;/li&gt;&#xA;&lt;li&gt;Add map of current location&lt;/li&gt;&#xA;&lt;li&gt;Add weather at current location&lt;/li&gt;&#xA;&lt;li&gt;Show today&amp;rsquo;s entry in app widget&lt;/li&gt;&#xA;&lt;li&gt;Dark or light theme for editing&lt;/li&gt;&#xA;&lt;li&gt;Back up entries to a zip file&lt;/li&gt;&#xA;&lt;li&gt;Optional edit cursor position control&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
 </rss>

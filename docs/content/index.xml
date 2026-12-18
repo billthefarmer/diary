@@ -1,104 +1,117 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Content on Diary</title>
-    <link>https://billthefarmer.github.io/diary/content/</link>
-    <description>Recent content in Content on Diary</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-gb</language>
-    <copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
-    <lastBuildDate>Sat, 15 Jul 2023 19:36:58 +0100</lastBuildDate>
-    <atom:link href="https://billthefarmer.github.io/diary/content/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Text</title>
-      <link>https://billthefarmer.github.io/diary/content/text/</link>
-      <pubDate>Sun, 16 Feb 2020 19:12:44 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/text/</guid>
-      <description>You may receive text clips from another app. A date picker will pop up. The text will be appended to the entry selected.</description>
-    </item>
-    <item>
-      <title>Media</title>
-      <link>https://billthefarmer.github.io/diary/content/media/</link>
-      <pubDate>Sun, 16 Feb 2020 19:12:10 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/media/</guid>
-      <description>You may store media in the diary storage folders and reference them in diary entries, so markdown text ![cat](cat.jpg) will display cat.jpg stored in the current month folder which is Diary/&amp;lt;year&amp;gt;/&amp;lt;month&amp;gt; on the sdcard. You may either add media from media providers like file managers or image managers or receive media sent by other apps. Media added will be added at the current cursor position. Media sent by other apps will pop up a date picker.</description>
-    </item>
-    <item>
-      <title>Markdown</title>
-      <link>https://billthefarmer.github.io/diary/content/markdown/</link>
-      <pubDate>Sat, 15 Jul 2023 19:26:02 +0100</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/markdown/</guid>
-      <description>Diary supports several markdown extensions including autolink, tables using vertical bar characters, heading anchor, underlining using ++underline++, strikethrough using ~~strike~~, YAML front matter, task lists using - [x] task #1, - [ ] task #2, superscript using ^super^, subscript using ~sub~.</description>
-    </item>
-    <item>
-      <title>Task Lists</title>
-      <link>https://billthefarmer.github.io/diary/content/task-lists/</link>
-      <pubDate>Sat, 15 Jul 2023 19:30:46 +0100</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/task-lists/</guid>
-      <description>To change the state of check boxes in a task list switch to the edit view and tap on the box [ ]. The box will change state and the edit cursor will be where you tapped.</description>
-    </item>
-    <item>
-      <title>Latex</title>
-      <link>https://billthefarmer.github.io/diary/content/latex/</link>
-      <pubDate>Sun, 16 Feb 2020 19:10:57 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/latex/</guid>
-      <description>Diary doesn&amp;rsquo;t support LaTeX, but it is possible to use an external site to add LaTeX formatted images.&#xA;![Math](http://www.sciweavers.org/tex2img.php?eq=\sum_{i=1}^{n}x_{i}^{2} &amp;amp;bc=cornsilk&amp;amp;fc=black&amp;amp;im=jpg&amp;amp;fs=24&amp;amp;ff=arev) \sum_{i=1}^{n}x_{i}^{2} \( \sum_{i=1}^{n}x_{i}^{2} \)&#xA;If you don&amp;rsquo;t intend to change the image, you can copy it and use that instead, which will then work offline.</description>
-    </item>
-    <item>
-      <title>Svgbob</title>
-      <link>https://billthefarmer.github.io/diary/content/svgbob/</link>
-      <pubDate>Wed, 16 Dec 2020 15:12:09 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/svgbob/</guid>
-      <description>Diary doesn&amp;rsquo;t support text diagrams, but will display SVG images produced by an online editor Svgbob Editor.</description>
-    </item>
-    <item>
-      <title>Links</title>
-      <link>https://billthefarmer.github.io/diary/content/links/</link>
-      <pubDate>Sun, 16 Feb 2020 19:11:43 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/links/</guid>
-      <description>You may put links in diary pages, so [DuckDuckGo](https://duckduckgo.com) will show a link to DuckDuckGo. Links will be followed if touched. Use the back button in the toolbar or the navigation bar to return to the diary page. Links to other diary pages may either be a relative reference to the entry file [Sunday](25.txt), or use a date URI [Whenever](date:17/10/2017). Use your local convention for short form numeric dates (UK: dd/mm/yyyy, US: mm/dd/yyyy).</description>
-    </item>
-    <item>
-      <title>Maps</title>
-      <link>https://billthefarmer.github.io/diary/content/maps/</link>
-      <pubDate>Sun, 16 Feb 2020 19:12:00 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/maps/</guid>
-      <description>You may put OpenStreetMap maps in diary pages with a geo URI ![osm](geo:&amp;lt;lat&amp;gt;,&amp;lt;lng&amp;gt;). Geo uris received from other apps will be converted to ![osm](geo:&amp;lt;lat&amp;gt;,&amp;lt;lng&amp;gt;) syntax in the diary entry.</description>
-    </item>
-    <item>
-      <title>Events</title>
-      <link>https://billthefarmer.github.io/diary/content/events/</link>
-      <pubDate>Mon, 17 Feb 2020 09:32:41 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/events/</guid>
-      <description>You may add an event to the calendar by adding a line to a diary entry which begins with an at symbol (@) followed by a time and an event title @ 10:30 Dentist. An event will be added to the calendar when the entry is saved. A colon will be added after the &amp;lsquo;at&amp;rsquo; symbol when the event has been added @:10:30 Dentist. Use the Calendar app to remove or edit events.</description>
-    </item>
-    <item>
-      <title>Cursor Position</title>
-      <link>https://billthefarmer.github.io/diary/content/cursor/</link>
-      <pubDate>Mon, 17 Feb 2020 09:36:25 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/cursor/</guid>
-      <description>You may put a line in an entry to control or remember the edit cursor position. This will not appear in the markdown view. Put [&amp;lt;]: # on a line for the start of an entry, [&amp;gt;]: # for the end of an entry. Put [#]: # for the cursor position to be remembered. There should be no other text on the line. The current cursor position will be added when the entry is saved [#]: # (nnn).</description>
-    </item>
-    <item>
-      <title>Styles</title>
-      <link>https://billthefarmer.github.io/diary/content/styles/</link>
-      <pubDate>Sun, 16 Feb 2020 19:12:37 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/styles/</guid>
-      <description>You may add custom styles to the markdown formatting by placing a styles.css file in the Diary/css folder, which will replace the built in styles file which simply limits the width of images to the page width. Use the built in editor to create a styles file. You must use the editor accept tick button to save the edits.&#xA;Caution – There is no such thing as a markdown syntax error, but syntax errors in a styles file may cause unpredictable results and affect all diary pages.</description>
-    </item>
-    <item>
-      <title>Scripts</title>
-      <link>https://billthefarmer.github.io/diary/content/scripts/</link>
-      <pubDate>Sun, 16 Feb 2020 19:12:20 +0000</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/scripts/</guid>
-      <description>You may add custom javascript to be loaded into all diary pages by placing a script.js file in the Diary/js folder. Use the built in editor to create a script file. You must use the editor accept tick button to save the edits. Errors in the script will be logged by the WebView which displays the page. See Javascript tutorial.&#xA;If you want to use javascript libraries or write a large script it might be a good idea to use the Google Closure Compiler to check and minimise your code.</description>
-    </item>
-    <item>
-      <title>Emojies</title>
-      <link>https://billthefarmer.github.io/diary/content/emojies/</link>
-      <pubDate>Sat, 15 Jul 2023 19:36:58 +0100</pubDate>
-      <guid>https://billthefarmer.github.io/diary/content/emojies/</guid>
-      <description>There is a script, emojies.js in the data folder and a minimised version, emojies.min.js. Either may be copied to the script.js file as above. The script is a work in progress, it could do with some TLC from an expert.</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Content on Diary</title>
+		<link>https://billthefarmer.github.io/diary/content/</link>
+		<description>Recent content in Content on Diary</description>
+		<generator>Hugo</generator>
+		<language>en-gb</language>
+		
+		
+		
+			<copyright>Copyright &amp;copy; 2006 Bill Farmer</copyright>
+		
+		
+			<lastBuildDate>Sat, 15 Jul 2023 19:36:58 +0100</lastBuildDate>
+		
+			<atom:link href="https://billthefarmer.github.io/diary/content/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Text</title>
+				<link>https://billthefarmer.github.io/diary/content/text/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:44 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/text/</guid>
+				<description>&lt;p&gt;You may receive text clips from another app. A date picker will pop&#xA;up. The text will be appended to the entry selected.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Media</title>
+				<link>https://billthefarmer.github.io/diary/content/media/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:10 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/media/</guid>
+				<description>&lt;p&gt;You may store media in the diary storage folders and reference them in&#xA;diary entries, so markdown text &lt;code&gt;![cat](cat.jpg)&lt;/code&gt; will display&#xA;&lt;code&gt;cat.jpg&lt;/code&gt; stored in the current month folder which is&#xA;&lt;code&gt;Diary/&amp;lt;year&amp;gt;/&amp;lt;month&amp;gt;&lt;/code&gt; on the sdcard. You may either add media from&#xA;media providers like file managers or image managers or receive media&#xA;sent by other apps. Media added will be added at the current cursor&#xA;position. Media sent by other apps will pop up a date picker. The&#xA;media will be appended to the selected page. Content URIs&#xA;(&lt;code&gt;content://&lt;/code&gt;) sent by some media providers and apps will be resolved&#xA;to file URIs (&lt;code&gt;file:///&lt;/code&gt;) if possible. Media will be added using&#xA;markdown image syntax (&lt;code&gt;![&amp;lt;name&amp;gt;](&amp;lt;url&amp;gt;)&lt;/code&gt;), which will be parsed into&#xA;an HTML5 media player, text clips will be added as above, URLs will be&#xA;added as a link. Media added from removable SD cards not part of the&#xA;device storage may work but may not be persistent and is not supported.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Markdown</title>
+				<link>https://billthefarmer.github.io/diary/content/markdown/</link>
+				<pubDate>Sat, 15 Jul 2023 19:26:02 +0100</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/markdown/</guid>
+				<description>&lt;p&gt;Diary supports several markdown extensions including autolink, tables&#xA;using vertical bar characters, heading anchor, underlining using&#xA;&lt;code&gt;++underline++&lt;/code&gt;, strikethrough using &lt;code&gt;~~strike~~&lt;/code&gt;, YAML front matter,&#xA;task lists using &lt;code&gt;- [x] task #1&lt;/code&gt;, &lt;code&gt;- [ ] task #2&lt;/code&gt;, superscript using&#xA;&lt;code&gt;^super^&lt;/code&gt;, subscript using &lt;code&gt;~sub~&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Task Lists</title>
+				<link>https://billthefarmer.github.io/diary/content/task-lists/</link>
+				<pubDate>Sat, 15 Jul 2023 19:30:46 +0100</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/task-lists/</guid>
+				<description>&lt;p&gt;To change the state of check boxes in a task list switch to the edit&#xA;view and tap on the box &lt;code&gt;[ ]&lt;/code&gt;. The box will change state and the edit&#xA;cursor will be where you tapped.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Latex</title>
+				<link>https://billthefarmer.github.io/diary/content/latex/</link>
+				<pubDate>Sun, 16 Feb 2020 19:10:57 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/latex/</guid>
+				<description>&lt;p&gt;Diary doesn&amp;rsquo;t support &lt;a href=&#34;https://en.wikipedia.org/wiki/LaTeX&#34;&gt;LaTeX&lt;/a&gt;,&#xA;but it is possible to use an external site to add LaTeX formatted&#xA;images.&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;![Math](http://www.sciweavers.org/tex2img.php?eq=\sum_{i=1}^{n}x_{i}^{2}&#xA;    &amp;amp;bc=cornsilk&amp;amp;fc=black&amp;amp;im=jpg&amp;amp;fs=24&amp;amp;ff=arev)&#xA;&#xA;\sum_{i=1}^{n}x_{i}^{2}&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;p&gt;\(&#xA;\sum_{i=1}^{n}x_{i}^{2}&#xA;\)&lt;/p&gt;&#xA;&lt;p&gt;If you don&amp;rsquo;t intend to change the image, you can copy it and use that&#xA;instead, which will then work offline.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Svgbob</title>
+				<link>https://billthefarmer.github.io/diary/content/svgbob/</link>
+				<pubDate>Wed, 16 Dec 2020 15:12:09 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/svgbob/</guid>
+				<description>&lt;p&gt;Diary doesn&amp;rsquo;t support text diagrams, but will display SVG images&#xA;produced by an online editor &lt;a href=&#34;https://svgbob-editor.netlify.app/&#34;&gt;Svgbob&#xA;Editor&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/Bob.svg&#34; alt=&#34;Svgbob&#34;&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Links</title>
+				<link>https://billthefarmer.github.io/diary/content/links/</link>
+				<pubDate>Sun, 16 Feb 2020 19:11:43 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/links/</guid>
+				<description>&lt;p&gt;You may put links in diary pages, so&#xA;&lt;code&gt;[DuckDuckGo](https://duckduckgo.com)&lt;/code&gt; will show a link to&#xA;DuckDuckGo. Links will be followed if touched. Use the back button in&#xA;the toolbar or the navigation bar to return to the diary page. Links&#xA;to other diary pages may either be a relative reference to the entry&#xA;file &lt;code&gt;[Sunday](25.txt)&lt;/code&gt;, or use a date URI&#xA;&lt;code&gt;[Whenever](date:17/10/2017)&lt;/code&gt;. Use your local convention for short&#xA;form numeric dates (UK: &lt;code&gt;dd/mm/yyyy&lt;/code&gt;, US: &lt;code&gt;mm/dd/yyyy&lt;/code&gt;). Use the back&#xA;button to return. The back button may be used to retrace your path&#xA;through diary entries and external web pages. Use the &lt;strong&gt;Today&lt;/strong&gt; button&#xA;to clear the navigation entries.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Maps</title>
+				<link>https://billthefarmer.github.io/diary/content/maps/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:00 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/maps/</guid>
+				<description>&lt;p&gt;You may put &lt;a href=&#34;https://www.openstreetmap.org&#34;&gt;OpenStreetMap&lt;/a&gt; maps in&#xA;diary pages with a geo URI &lt;code&gt;![osm](geo:&amp;lt;lat&amp;gt;,&amp;lt;lng&amp;gt;)&lt;/code&gt;. Geo uris&#xA;received from other apps will be converted to&#xA;&lt;code&gt;![osm](geo:&amp;lt;lat&amp;gt;,&amp;lt;lng&amp;gt;)&lt;/code&gt; syntax in the diary entry. The &lt;strong&gt;Add map&lt;/strong&gt;&#xA;menu entry will ask for the location permission and add a map of the&#xA;current location. The permission may be refused in which case it just&#xA;won&amp;rsquo;t work.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Weather</title>
+				<link>https://billthefarmer.github.io/diary/content/weather/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:00 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/weather/</guid>
+				<description>&lt;p&gt;The &lt;strong&gt;Add weather&lt;/strong&gt; menu entry will ask for the location permission&#xA;and add the current weather at the current location. The permission&#xA;may be refused in which case it just won&amp;rsquo;t work.&lt;/p&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th style=&#34;text-align: center&#34;&gt;Weather&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th style=&#34;text-align: center&#34;&gt;Temperature&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th style=&#34;text-align: center&#34;&gt;Humidity&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th style=&#34;text-align: center&#34;&gt;Precipitation&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th style=&#34;text-align: center&#34;&gt;Wind&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td style=&#34;text-align: center&#34;&gt;☀️&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td style=&#34;text-align: center&#34;&gt;10.5°C  7.4°C&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td style=&#34;text-align: center&#34;&gt;79%&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td style=&#34;text-align: center&#34;&gt;0.00mm&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td style=&#34;text-align: center&#34;&gt;16.2km/h WSW&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;</description>
+			</item>
+			<item>
+				<title>Events</title>
+				<link>https://billthefarmer.github.io/diary/content/events/</link>
+				<pubDate>Mon, 17 Feb 2020 09:32:41 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/events/</guid>
+				<description>&lt;p&gt;You may add an event to the calendar by adding a line to a diary entry&#xA;which begins with an at symbol (@) followed by a time and an event&#xA;title &lt;code&gt;@ 10:30 Dentist&lt;/code&gt;. An event will be added to the calendar when&#xA;the entry is saved. A colon will be added after the &amp;lsquo;at&amp;rsquo; symbol when&#xA;the event has been added &lt;code&gt;@:10:30 Dentist&lt;/code&gt;. Use the Calendar app to&#xA;remove or edit events. Do not remove the colon from the diary entry or&#xA;the event will be added again. You may add events from the calendar to&#xA;the current diary entry. Events will be added from the relevant&#xA;calendar date.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Cursor Position</title>
+				<link>https://billthefarmer.github.io/diary/content/cursor/</link>
+				<pubDate>Mon, 17 Feb 2020 09:36:25 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/cursor/</guid>
+				<description>&lt;p&gt;You may put a line in an entry to control or remember the edit cursor&#xA;position. This will not appear in the markdown view. Put &lt;code&gt;[&amp;lt;]: #&lt;/code&gt; on a&#xA;line for the start of an entry, &lt;code&gt;[&amp;gt;]: #&lt;/code&gt; for the end of an entry. Put&#xA;&lt;code&gt;[#]: #&lt;/code&gt; for the cursor position to be remembered. There should be no&#xA;other text on the line. The current cursor position will be added when&#xA;the entry is saved &lt;code&gt;[#]: # (nnn)&lt;/code&gt;. Because entries are only saved if&#xA;they are changed, moving the cursor with no other change will not move&#xA;the saved position.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Styles</title>
+				<link>https://billthefarmer.github.io/diary/content/styles/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:37 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/styles/</guid>
+				<description>&lt;p&gt;You may add custom styles to the markdown formatting by placing a&#xA;&lt;code&gt;styles.css&lt;/code&gt; file in the &lt;code&gt;Diary/css&lt;/code&gt; folder, which will replace the&#xA;built in styles file which simply limits the width of images to the&#xA;page width. Use the built in editor to create a styles file. You must&#xA;use the editor &lt;code&gt;accept&lt;/code&gt; tick button to save the edits.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Caution&lt;/strong&gt; – There is no such thing as a markdown syntax error, but&#xA;syntax errors in a styles file may cause unpredictable results and&#xA;affect all diary pages. See&#xA;&lt;a href=&#34;https://www.w3schools.com/Css&#34;&gt;CSS Tutorial&lt;/a&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Scripts</title>
+				<link>https://billthefarmer.github.io/diary/content/scripts/</link>
+				<pubDate>Sun, 16 Feb 2020 19:12:20 +0000</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/scripts/</guid>
+				<description>&lt;p&gt;You may add custom javascript to be loaded into all diary pages by&#xA;placing a &lt;code&gt;script.js&lt;/code&gt; file in the &lt;code&gt;Diary/js&lt;/code&gt; folder. Use the built in&#xA;editor to create a script file. You must use the editor &lt;code&gt;accept&lt;/code&gt; tick&#xA;button to save the edits. Errors in the script will be logged by the&#xA;&lt;a href=&#34;https://developer.android.com/reference/android/webkit/WebView&#34;&gt;WebView&lt;/a&gt;&#xA;which displays the page. See&#xA;&lt;a href=&#34;https://www.w3schools.com/js&#34;&gt;Javascript tutorial&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If you want to use javascript libraries or write a large script it&#xA;might be a good idea to use the Google&#xA;&lt;a href=&#34;https://developers.google.com/closure/compiler&#34;&gt;Closure Compiler&lt;/a&gt; to&#xA;check and minimise your code. It will handle multiple input files.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Emojies</title>
+				<link>https://billthefarmer.github.io/diary/content/emojies/</link>
+				<pubDate>Sat, 15 Jul 2023 19:36:58 +0100</pubDate>
+				<guid>https://billthefarmer.github.io/diary/content/emojies/</guid>
+				<description>&lt;p&gt;There is a script,&#xA;&lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/emojies.js&#34;&gt;emojies.js&lt;/a&gt;&#xA;in the data folder and a minimised version,&#xA;&lt;a href=&#34;https://github.com/billthefarmer/diary/blob/master/data/emojies.min.js&#34;&gt;emojies.min.js&lt;/a&gt;. Either&#xA;may be copied to the &lt;code&gt;script.js&lt;/code&gt; file as above. The script is a work&#xA;in progress, it could do with some TLC from an expert.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

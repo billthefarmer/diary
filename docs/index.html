@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb">
 <head>
-  <meta name="generator" content="Hugo 0.122.0">
+  <meta name="generator" content="Hugo 0.172.0">
 
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
@@ -175,6 +175,10 @@
                 
             
                 
+                    <li><a href="#weather">Weather</a></li>
+                
+            
+                
                     <li><a href="#events">Events</a></li>
                 
             
@@ -251,7 +255,7 @@
 
   <div class="version">
     <p id="version">
-  Copyright &copy; 2024 Bill Farmer
+  Copyright &copy; 2026 Bill Farmer
 </p>
 
   </div>
@@ -303,6 +307,8 @@ Polish, Brazilian Portuguese, Dutch and simplified Chinese</li>
 <li>Incremental search of diary entries</li>
 <li>Add events to calendar</li>
 <li>Add events from calendar</li>
+<li>Add map of current location</li>
+<li>Add weather at current location</li>
 <li>Show today&rsquo;s entry in app widget</li>
 <li>Dark or light theme for editing</li>
 <li>Back up entries to a zip file</li>
@@ -356,9 +362,15 @@ Polish, Brazilian Portuguese, Dutch and simplified Chinese</li>
 <li><strong>Print</strong> – print current diary entry</li>
 <li><strong>Share</strong> – share current diary entry</li>
 <li><strong>Use template</strong> – use template for current entry if empty</li>
+<li><strong>Add content</strong>
+<ul>
 <li><strong>Add time</strong> – add the current time to diary entry</li>
 <li><strong>Add events</strong> – add calendar events to diary entry</li>
 <li><strong>Add media</strong> – show a media picker to select media</li>
+<li><strong>Add map</strong> – Add an OpenStreetMap map to diary entry</li>
+<li><strong>Add weather</strong> – Add current weather to diary entry</li>
+</ul>
+</li>
 <li><strong>Edit styles</strong> – show an editor to edit the custom styles</li>
 <li><strong>Edit script</strong> – show an editor to edit custom javascript</li>
 <li><strong>Backup</strong> – backup entries to a zip file</li>
@@ -492,7 +504,7 @@ text to find the desired entry.</p>
     
     <div class="content">
         <p>You may use an index page. If an index page is set the app will start
-on that page unless receiving media from another app.See <a href="#links">Links</a>
+on that page unless receiving media from another app.See <a href="/diary/using/index-page/#links">Links</a>
 for the syntax for links to other diary entries and external sites.</p>
 
     </div>
@@ -549,7 +561,7 @@ widget:</p>
         <p>There is a <a href="https://github.com/billthefarmer/diary/blob/master/data/help.md">help</a>, a <a href="https://github.com/billthefarmer/diary/blob/master/data/test.md">test</a>, an example <a href="https://github.com/billthefarmer/diary/blob/master/data/styles.md">styles</a> file and an
 example <a href="https://github.com/billthefarmer/diary/blob/master/data/script.md">script</a> file, which may be copied in to an entry for
 reference if required.</p>
-<p>You may put a link to the embedded <a href="">help
+<p>You may put a link to the embedded <a href="#ZgotmplZ">help
 file</a>,
 <code>[Help](file:///android_asset/help.md)</code> in an entry. Selecting it will
 load a copy into the markdown view. Long touch on a word and choose
@@ -741,7 +753,47 @@ to clear the navigation entries.</p>
         <p>You may put <a href="https://www.openstreetmap.org">OpenStreetMap</a> maps in
 diary pages with a geo URI <code>![osm](geo:&lt;lat&gt;,&lt;lng&gt;)</code>. Geo uris
 received from other apps will be converted to
-<code>![osm](geo:&lt;lat&gt;,&lt;lng&gt;)</code> syntax in the diary entry.</p>
+<code>![osm](geo:&lt;lat&gt;,&lt;lng&gt;)</code> syntax in the diary entry. The <strong>Add map</strong>
+menu entry will ask for the location permission and add a map of the
+current location. The permission may be refused in which case it just
+won&rsquo;t work.</p>
+
+    </div>
+</section>
+
+        
+    
+        
+            <section class="page" id="weather">
+    
+    <h3>
+        <a href="#weather">Weather</a>
+    </h3>
+    
+    <div class="content">
+        <p>The <strong>Add weather</strong> menu entry will ask for the location permission
+and add the current weather at the current location. The permission
+may be refused in which case it just won&rsquo;t work.</p>
+<table>
+	<thead>
+			<tr>
+					<th style="text-align: center">Weather</th>
+					<th style="text-align: center">Temperature</th>
+					<th style="text-align: center">Humidity</th>
+					<th style="text-align: center">Precipitation</th>
+					<th style="text-align: center">Wind</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: center">☀️</td>
+					<td style="text-align: center">10.5°C  7.4°C</td>
+					<td style="text-align: center">79%</td>
+					<td style="text-align: center">0.00mm</td>
+					<td style="text-align: center">16.2km/h WSW</td>
+			</tr>
+	</tbody>
+</table>
 
     </div>
 </section>
