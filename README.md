@@ -1,8 +1,6 @@
 # ![Diary](ic_launcher.png) Diary [![.github/workflows/main.yml](https://github.com/billthefarmer/diary/workflows/.github/workflows/build.yml/badge.svg)](https://github.com/billthefarmer/diary/actions) [![Release](https://img.shields.io/github/release/billthefarmer/diary.svg?logo=github)](https://github.com/billthefarmer/diary/releases)
 [<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.svg" alt="Get it on F-Droid" height="80">](https://f-droid.org/packages/org.billthefarmer.diary)
 
-## This app is no longer being maintained. Please feel free to fork or whatever.
-
 Diary is an innovative app where you could put your personal notes or
 personal journals every day. It's one of the best choices out there!
 
@@ -50,6 +48,12 @@ WebView](https://play.google.com/store/apps/details?id=com.google.android.webvie
 system component in [Google Play](https://play.google.com/store), but
 installing it does not seem to help.
 
+### Displaying maps
+[OpenStreetMap](https://www.openstreetmap.org/) have begun using
+[WebGL](https://en.wikipedia.org/wiki/WebGL) in the embedded map used
+in this app. This doesn't appear to work on older phones. Using the
+**view Larger Map** link does work.
+
 * Entries saved in plain text files
 * Browse entries
 * English, Catalan, Spanish, Italian, Japanese, German, French,
@@ -69,6 +73,8 @@ installing it does not seem to help.
 * Incremental search of diary entries
 * Add events to calendar
 * Add events from calendar
+* Add map
+* Add weather
 * Show today's entry in app widget
 * Dark or light theme for editing
 * Back up entries to a zip file
@@ -89,9 +95,12 @@ The toolbar buttons are, from left to right:
 * **Print** &ndash; print current diary entry
 * **Share** &ndash; share current diary entry
 * **Use template** &ndash; use template for current entry if empty
-* **Add time** &ndash; add the current time to diary entry
-* **Add events** &ndash; add calendar events to diary entry
-* **Add media** &ndash; show a media picker to select media
+* **Add content**
+  * **Add time** &ndash; add the current time to diary entry
+  * **Add events** &ndash; add calendar events to diary entry
+  * **Add media** &ndash; show a media picker to select media
+  * **Add map** &ndash; Add an OpenStreetMap map to diary entry
+  * **Add weather** &ndash; Add current weather to diary entry
 * **Edit styles** &ndash; show an editor to edit the custom styles
 * **Edit script** &ndash; show an editor to edit custom javascript
 * **Backup** &ndash; backup entries to a zip file
@@ -259,7 +268,19 @@ a copy in the chosen entry.
 You may put [OpenStreetMap](https://www.openstreetmap.org) maps in
 diary pages with a geo URI `![osm](geo:<lat>,<lng>)`. Geo uris
 received from other apps will be converted to
-`![osm](geo:<lat>,<lng>)` syntax in the diary entry.
+`![osm](geo:<lat>,<lng>)` syntax in the diary entry. The **Add map**
+menu entry will ask for the location permission and add a map of the
+current location. The permission may be refused in which case it just
+won't work.
+
+## Weather
+The **Add weather** menu entry will ask for the location permission
+and add the current weather at the current location. The permission
+may be refused in which case it just won't work.
+
+| Weather | Temperature | Humidity | Precipitation | Wind |
+| :-: | :-: | :-: | :-: | :-: |
+| ☀️ | 10.5°C  7.4°C | 79% | 0.00mm | 16.2km/h WSW |
 
 ## Events
 You may add an event to the calendar by adding a line to a diary entry

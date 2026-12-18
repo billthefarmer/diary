@@ -2013,7 +2013,7 @@ public class Diary extends Activity
         }
     }
 
-    // getWeatherDirection
+    // getWindDirection
     private String getWindDirection(int dir)
     {
         if (dir < 0 || dir > 359)
