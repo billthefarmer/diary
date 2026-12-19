@@ -132,6 +132,7 @@ public class Diary extends Activity
     public final static int REQUEST_OPEN = 4;
     public final static int REQUEST_LOCATION = 5;
     public final static int REQUEST_WEATHER = 6;
+    public final static int REQUEST_CALENDAR = 7;
 
     public final static int POSITION_DELAY = 128;
     public final static int VISIBLE_DELAY = 2048;
@@ -554,11 +555,18 @@ public class Diary extends Activity
                 }
             });
 
+            if (checkSelfPermission(Manifest.permission.WRITE_CALENDAR)
+                != PackageManager.PERMISSION_GRANTED)
+                requestPermissions(new String[]
+                {Manifest.permission.WRITE_CALENDAR,
+                 Manifest.permission.READ_CALENDAR},
+                                   REQUEST_CALENDAR);
             today();
             return;
         }
 
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.M &&
             checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE)
             != PackageManager.PERMISSION_GRANTED)
         {
@@ -570,7 +578,9 @@ public class Diary extends Activity
                 case DialogInterface.BUTTON_POSITIVE:
                     requestPermissions(new String[]
                     {Manifest.permission.WRITE_EXTERNAL_STORAGE,
-                     Manifest.permission.READ_EXTERNAL_STORAGE},
+                     Manifest.permission.READ_EXTERNAL_STORAGE,
+                     Manifest.permission.WRITE_CALENDAR,
+                     Manifest.permission.READ_CALENDAR},
                                        REQUEST_OPEN);
                     break;
 
@@ -2625,7 +2635,8 @@ public class Diary extends Activity
     // save
     private void save()
     {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
         {
             if (checkSelfPermission(Manifest.permission.WRITE_EXTERNAL_STORAGE)
                 != PackageManager.PERMISSION_GRANTED)
@@ -2775,7 +2786,8 @@ public class Diary extends Activity
     // load
     private void load()
     {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
         {
             if (checkSelfPermission(Manifest.permission.READ_EXTERNAL_STORAGE)
                 != PackageManager.PERMISSION_GRANTED)
@@ -3069,7 +3081,8 @@ public class Diary extends Activity
         if (textView.length() > 0)
             return;
 
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.R &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.M)
         {
             if (checkSelfPermission(Manifest.permission.READ_EXTERNAL_STORAGE)
                 != PackageManager.PERMISSION_GRANTED)
