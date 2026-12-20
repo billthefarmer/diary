@@ -11,14 +11,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: "actions/checkout@v7"
+
       - name: Install openjdk-21
         run: |
           sudo apt update
           sudo apt install -y openjdk-21-jdk
-          sudo update-alternatives --auto java
-
-      - name: Checkout
-        uses: "actions/checkout@v7"
+          sudo update-alternatives --list java
 
       - name: Build with Gradle
         run: ./gradlew build
