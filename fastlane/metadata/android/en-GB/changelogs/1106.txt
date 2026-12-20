@@ -1,0 +1,4 @@
+ * Text only view for no markdown
+ * Add map from menu
+ * Add weather from menu
+ * Use executor for background tasks
